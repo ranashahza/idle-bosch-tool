@@ -1,0 +1,5 @@
+1
+https://raw.githubusercontent.com/ranashahza/idle-bosch-tool/main/IDLE_BOSCH_v1.0.exe
+e6f67f273347978720160022b995f0aa
+- IDLE BOSCH v1.0 first release
+- Bosch ECU idle RPM: Cold / Warm / AC
