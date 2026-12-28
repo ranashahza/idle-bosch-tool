@@ -1,5 +1,6 @@
-1
-https://raw.githubusercontent.com/ranashahza/idle-bosch-tool/main/IDLE_BOSCH_v1.0.exe
-e6f67f273347978720160022b995f0aa
-- IDLE BOSCH v1.0 first release
-- Bosch ECU idle RPM: Cold / Warm / AC
+11
+https://raw.githubusercontent.com/ranashahza/idle-bosch-tool/main/IDLE_BOSCH_v1.1.exe
+3c27acba8334ac29598e98f05d5c5916
+- IDLE BOSCH v1.1 design update
+- Shining glow gauges, needles and dial like design picture
+- Window resize scaling, dark title bar, rounded corners
