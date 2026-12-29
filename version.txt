@@ -1,5 +1,5 @@
 15
 https://raw.githubusercontent.com/ranashahza/idle-bosch-tool/main/IDLE_BOSCH_v1.5.exe
 0a32db46d68cfff2e00bfe60a4704b03
-- IDLE BOSCH v1.5 CAT OFF 89663-02E90 diesel added
+- IDLE BOSCH v1.5 CAT OFF 89663-02E90 petrol added
 - CAT OFF ready status, RPM band is file par
