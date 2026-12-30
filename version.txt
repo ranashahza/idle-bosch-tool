@@ -1,5 +1,9 @@
-15
-https://raw.githubusercontent.com/ranashahza/idle-bosch-tool/main/IDLE_BOSCH_v1.5.exe
-0a32db46d68cfff2e00bfe60a4704b03
-- IDLE BOSCH v1.5 CAT OFF 89663-02E90 petrol added
-- CAT OFF ready status, RPM band is file par
+16
+https://raw.githubusercontent.com/ranashahza/idle-bosch-tool/main/IDLE_BOSCH_v1.6.exe
+0c9c8f180e4e68e51fb454d7210e5318
+- IDLE BOSCH v1.6
+- Hardware ID upgrade: Windows dobara karne se activation nahi tootegi
+- Ek hardware cheez (disk / board / network) badal jaye to bhi wohi key chalegi
+- Purani key chalegi, naya KeyGen nahi chahiye
+- CAT OFF 89663-02E90 petrol
+- Internet connection required
